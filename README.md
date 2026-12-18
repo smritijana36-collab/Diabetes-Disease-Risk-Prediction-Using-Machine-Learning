@@ -12,8 +12,8 @@ A Machine Learning project focused on predicting the likelihood of diabetes usin
 |-|-|
 |University|Brainware University|
 |Course|BCA MAWT|
-|Student Name|Aditya Patra|
-|Student Code|BWU/BCM/24/028|
+|Student Name|Smriti Jana|
+|Student Code|BWU/BCM/24/007|
 |Subject|Machine Learning|
 |Project Type|Project Based Learning (PBL)|
 |Project Topic|Diabetes Disease Risk Prediction|
